@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Deal Finds | The Best Digital & Physical Offers</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f3f4f6; }
+        h1, h2, h3, .brand-font { font-family: 'Poppins', sans-serif; }
+        
+        .deal-card { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .deal-card:hover { transform: translateY(-8px); box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15); }
+        
+        /* Ajuste de Imagens */
+        .img-container { overflow: hidden; position: relative; }
+        .img-container img { transition: transform 0.5s ease; width: 100%; height: 100%; object-fit: cover; }
+        .deal-card:hover .img-container img { transform: scale(1.08); }
+        
+        /* Ajuste especifico para imagens com fundo branco (produtos 1 e 2) */
+        .img-contain { object-fit: contain !important; padding: 1rem; }
+        
+        .btn-cta { transition: all 0.2s; }
+        .btn-cta:hover { transform: scale(1.03); }
+        
+        .bg-animate {
+            background: linear-gradient(-45deg, #111827, #374151, #1f2937, #0f172a);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+        }
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen text-gray-800">
+
+    <!-- Top Bar -->
+    <div class="bg-red-600 text-white text-center py-2 text-xs md:text-sm font-bold tracking-widest uppercase">
+        <span class="text-yellow-300">⚡ FLASH SALE:</span> Special discounts active on selected products below!
+    </div>
+
+    <!-- Header -->
+    <header class="bg-animate text-white shadow-lg sticky top-0 z-50 border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="bg-gradient-to-tr from-yellow-400 to-yellow-200 p-2 rounded-lg text-gray-900 shadow-sm">
+                    <i data-lucide="award" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <span class="font-extrabold text-2xl tracking-tight brand-font">Trend<span class="text-yellow-400">Deals</span></span>
+                </div>
+            </div>
+            <div class="hidden md:flex gap-6 font-semibold text-sm uppercase tracking-wider text-gray-300">
+                <a href="#" class="hover:text-white transition">Health</a>
+                <a href="#" class="hover:text-white transition">Fitness</a>
+                <a href="#" class="hover:text-white transition">Wellness</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="bg-white py-12 md:py-20 border-b border-gray-200">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <span class="inline-block py-1 px-3 rounded-full bg-yellow-100 text-yellow-800 font-bold text-xs uppercase tracking-wider mb-4 border border-yellow-200">🏆 Editor's Choice 2026</span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 mb-6 leading-tight">
+                Discover The Internet's <br/> <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-yellow-500">Most Viral Health Solutions</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-500 font-medium max-w-2xl mx-auto">
+                We scour the web to find the highest-rated solutions for weight loss, metabolism, and improving your daily life. Claim your exclusive discounts below.
+            </p>
+        </div>
+    </section>
+
+    <!-- Grid -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 py-16">
+        <!-- 1 column on mobile, 2 on tablet, 3 on large screens -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- PRODUTO 1: The Smoothie Diet -->
+            <div class="deal-card bg-white rounded-2xl shadow-md border border-gray-100 flex flex-col relative overflow-hidden">
+                <div class="absolute top-3 left-3 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded z-10 shadow-sm uppercase">🔥 #1 Bestseller</div>
+                <div class="img-container h-56 bg-gray-50 border-b border-gray-100 flex items-center justify-center">
+                    <img src="https://go.smoothiediet.com/assets/images/bottom-download.png" alt="The Smoothie Diet" class="img-contain">
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                    <div class="text-yellow-400 flex mb-2"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-900 line-clamp-1">The Smoothie Diet</h3>
+                    <p class="text-sm text-gray-500 flex-grow mb-6 line-clamp-3">Delicious, easy-to-make smoothies for rapid weight loss, increased energy, and incredible health in just 21 days.</p>
+                    <a href="https://725b555k19v6mg0e0g1mu0r92t.hop.clickbank.net" target="_blank" class="btn-cta w-full text-center bg-gray-900 text-white font-bold py-3.5 rounded-xl hover:bg-red-600">Get Discount Now</a>
+                </div>
+            </div>
+
+            <!-- PRODUTO 2: Purisake -->
+            <div class="deal-card bg-white rounded-2xl shadow-md border border-gray-100 flex flex-col relative overflow-hidden">
+                <div class="absolute top-3 left-3 bg-purple-500 text-white text-xs font-bold px-2 py-1 rounded z-10 shadow-sm uppercase">✨ Viral</div>
+                <div class="img-container h-56 bg-gray-50 border-b border-gray-100 flex items-center justify-center">
+                    <img src="https://d2h8hiv6zzm73v.cloudfront.net/legacy/vendors/otppurisak/6packages1771833316717.png" alt="Purisake Packages" class="img-contain">
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                    <div class="text-yellow-400 flex mb-2"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star-half" class="w-4 h-4 fill-current"></i></div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-900 line-clamp-1">Purisake Metabolism</h3>
+                    <p class="text-sm text-gray-500 flex-grow mb-6 line-clamp-3">Optimize your metabolism and support healthy weight management effortlessly with this natural exotic formula.</p>
+                    <a href="https://fedd54weobxxnh8l4mzqseu0xf.hop.clickbank.net" target="_blank" class="btn-cta w-full text-center bg-gray-900 text-white font-bold py-3.5 rounded-xl hover:bg-purple-600">Watch Free Video</a>
+                </div>
+            </div>
+
+            <!-- PRODUTO 3: Ignitra -->
+            <div class="deal-card bg-white rounded-2xl shadow-md border border-gray-100 flex flex-col relative overflow-hidden">
+                <div class="absolute top-3 left-3 bg-rose-500 text-white text-xs font-bold px-2 py-1 rounded z-10 shadow-sm uppercase">🩸 Fast Results</div>
+                <div class="img-container h-56 bg-gray-100 border-b border-gray-100">
+                    <img src="https://d2h8hiv6zzm73v.cloudfront.net/legacy/vendors/ignitra/photo_2025-08-1110.43.301754930804781.jpeg" alt="Ignitra" class="object-cover">
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                    <div class="text-yellow-400 flex mb-2"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-900 line-clamp-1">Ignitra Boost</h3>
+                    <p class="text-sm text-gray-500 flex-grow mb-6 line-clamp-3">Ignite your metabolic rate and burn stubborn belly fat naturally with this powerful daily morning supplement.</p>
+                    <a href="https://c26e226mxiv8hh44jfkr66ex2v.hop.clickbank.net" target="_blank" class="btn-cta w-full text-center bg-gray-900 text-white font-bold py-3.5 rounded-xl hover:bg-rose-600">Check Availability</a>
+                </div>
+            </div>
+
+            <!-- PRODUTO 4: The Flat Belly Fix -->
+            <div class="deal-card bg-white rounded-2xl shadow-md border border-gray-100 flex flex-col relative overflow-hidden">
+                <div class="absolute top-3 left-3 bg-orange-500 text-white text-xs font-bold px-2 py-1 rounded z-10 shadow-sm uppercase">🍵 Morning Routine</div>
+                <div class="img-container h-56 bg-gray-100 border-b border-gray-100">
+                    <!-- A imagem original é meio cortada, então usamos object-cover para preencher bem -->
+                    <img src="https://29dayflatstomachformula.com/wp-content/uploads/2016/02/3-second-test.jpg" alt="Flat Belly Formula" class="object-cover object-top">
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                    <div class="text-yellow-400 flex mb-2"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star-half" class="w-4 h-4 fill-current"></i></div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-900 line-clamp-1">The Flat Belly Fix</h3>
+                    <p class="text-sm text-gray-500 flex-grow mb-6 line-clamp-3">The simple morning routine and 3-second test that targets deep belly fat without spending hours in the gym.</p>
+                    <a href="https://ef0d3aue0b1wpj73xvk6in4w69.hop.clickbank.net" target="_blank" class="btn-cta w-full text-center bg-gray-900 text-white font-bold py-3.5 rounded-xl hover:bg-orange-500">Learn The Secret</a>
+                </div>
+            </div>
+
+            <!-- PRODUTO 5: Dentitox Pro -->
+            <div class="deal-card bg-white rounded-2xl shadow-md border border-gray-100 flex flex-col relative overflow-hidden">
+                <div class="absolute top-3 left-3 bg-teal-500 text-white text-xs font-bold px-2 py-1 rounded z-10 shadow-sm uppercase">🦷 Dental Health</div>
+                <div class="img-container h-56 bg-gray-100 border-b border-gray-100 flex items-center justify-center bg-white p-4">
+                    <img src="https://lh3.googleusercontent.com/6e8OM-_TRX25Aieqv3qBPvwNhPdwt09wPsBoD8vfPCqPi-qmQ1vbQPyqrHG8xtVf2vaFU26WRHOKrba-nfqxulJ4qjRM3AqWKUld=w406" alt="Dentitox Pro" class="img-contain">
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                    <div class="text-yellow-400 flex mb-2"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-900 line-clamp-1">Dentitox Pro Drops</h3>
+                    <p class="text-sm text-gray-500 flex-grow mb-6 line-clamp-3">A unique liquid formula made from powerful plants and minerals that support healthy teeth and gums naturally.</p>
+                    <a href="https://49468ywg-l0aii2akq3nqm22fp.hop.clickbank.net" target="_blank" class="btn-cta w-full text-center bg-gray-900 text-white font-bold py-3.5 rounded-xl hover:bg-teal-600">View Special Offer</a>
+                </div>
+            </div>
+
+            <!-- PRODUTO 6: Eat Stop Eat -->
+            <div class="deal-card bg-white rounded-2xl shadow-md border border-gray-100 flex flex-col relative overflow-hidden">
+                <div class="absolute top-3 left-3 bg-blue-600 text-white text-xs font-bold px-2 py-1 rounded z-10 shadow-sm uppercase">⭐ Top Rated</div>
+                <div class="img-container h-56 bg-gray-100 border-b border-gray-100">
+                    <img src="https://eatstopeat.com/web/img/adam_before_after.jpg" alt="Eat Stop Eat System" class="object-cover object-top">
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                    <div class="text-yellow-400 flex mb-2"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-900 line-clamp-1">Eat Stop Eat System</h3>
+                    <p class="text-sm text-gray-500 flex-grow mb-6 line-clamp-3">The revolutionary intermittent fasting protocol. Discover how taking a break from eating can reset your hormones and burn fat.</p>
+                    <a href="https://988d411tsa41kfe6id5ipck418.hop.clickbank.net" target="_blank" class="btn-cta w-full text-center bg-gray-900 text-white font-bold py-3.5 rounded-xl hover:bg-blue-600">See Transformations</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer Disclaimers -->
+    <footer class="bg-gray-900 text-gray-400 py-16 mt-auto">
+        <div class="max-w-4xl mx-auto px-4 text-xs text-center space-y-5 leading-relaxed opacity-60">
+            <p><strong>AFFILIATE DISCLOSURE:</strong> The links contained in this product review may result in a small commission if you opt to purchase the product recommended at no additional cost to you. This goes towards supporting our research and editorial team.</p>
+            <p><strong>DISCLAIMER:</strong> Please understand that any advice or guidelines revealed here are not even remotely substitutes for sound medical or financial advice from a licensed healthcare provider or certified financial advisor. Make sure to consult with a professional before making any purchasing decision if you use medications or have concerns. The statements regarding these products have not been evaluated by the Food and Drug Administration. These products are not intended to diagnose, treat, cure, or prevent any disease.</p>
+            <p class="mt-8 font-medium tracking-widest uppercase text-gray-500">&copy; 2026 Trend Deals Portal. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
